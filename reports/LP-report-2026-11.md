@@ -25,19 +25,21 @@
 | [Explore SME matrix operations with interactive visualizations](https://learn.arm.com/learning-paths/cross-platform/explore-sme-visualisations/) | November 09, 2026 | November 21, 2026 | 12 |  | cross-platform |  |
 | [E2B](https://learn.arm.com/install-guides/e2b/) | November 17, 2026 | November 21, 2026 | 4 | ACM | install-guides |  |
 | [Distrobox](https://learn.arm.com/install-guides/distrobox/) | November 17, 2026 | November 21, 2026 | 4 |  | install-guides |  |
+| [Review C code for security vulnerabilities with Arm Metis](https://learn.arm.com/learning-paths/cross-platform/review-c-code-with-metis/) | November 18, 2026 | November 30, 2026 | 12 |  | cross-platform |  |
+| [Run optimized Arm AI Portal image upscaling models on Android](https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/ai-portal-mobile-image-upscaling/) | November 19, 2026 | November 30, 2026 | 11 |  | mobile-graphics-and-gaming |  |
 
 | Statistic | Value |
 |-----------|-------|
-| Number of Learning Paths published | 21 |
+| Number of Learning Paths published | 23 |
 | Number of ACM Learning Paths published | 4 |
-| Average time to publish (days) | 8.5 |
+| Average time to publish (days) | 8.8 |
 | Longest time to publish (days) | 28 |
-| Number in 'cross-platform' | 3 |
+| Number in 'cross-platform' | 4 |
 | Number in 'servers-and-cloud-computing' | 2 |
 | Number in 'laptops-and-desktops' | 2 |
 | Number in 'embedded-and-microcontrollers' | 4 |
 | Number in 'install-guides' | 9 |
-| Number in 'mobile-graphics-and-gaming' | 1 |
+| Number in 'mobile-graphics-and-gaming' | 2 |
 
 ## Planned Learning Paths
 | Title | Program | Created Date |
@@ -53,5 +55,5 @@
 Total planned Learning Paths: 7
 
 
-_Report generated on December 01, 2026 at 14:03:46 UTC_
+_Report generated on December 01, 2026 at 14:06:48 UTC_
 
