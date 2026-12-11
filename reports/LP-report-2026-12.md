@@ -12,17 +12,23 @@
 | [Run Hermes Agent with local Gemma 4 and llama.cpp on macOS](https://learn.arm.com/learning-paths/laptops-and-desktops/macos-hermes-gemma4-llamacpp/) | November 30, 2026 | December 04, 2026 | 4 |  | laptops-and-desktops |  |
 | [Analyze Android runtime performance on Arm using adb](https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/android_runtime_performance_adb/) | December 01, 2026 | December 04, 2026 | 3 |  | mobile-graphics-and-gaming |  |
 | [Strands Box: Install Guide](https://learn.arm.com/install-guides/strands-box/) | December 03, 2026 | December 04, 2026 | 1 | ACM | install-guides |  |
+| [Resume agent handoffs and find approval rules with Redis on Arm](https://learn.arm.com/learning-paths/servers-and-cloud-computing/redis-agent-memory/) | December 04, 2026 | December 11, 2026 | 7 | ACM | servers-and-cloud-computing |  |
+| [Run industrial AI visual inspection on Siemens Innexis ANA](https://learn.arm.com/learning-paths/automotive/visual-inspection-with-siemens-ana/) | December 04, 2026 | December 11, 2026 | 7 |  | automotive |  |
+| [Android NDK: Install Guide](https://learn.arm.com/install-guides/android-ndk/) | December 07, 2026 | December 11, 2026 | 4 |  | install-guides |  |
+| [Run an INT8 MatMul graph on Mali G2-Ultra NX](https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/nx-101/) | December 08, 2026 | December 11, 2026 | 3 |  | mobile-graphics-and-gaming |  |
+| [Weeny Cloud CLI: Install Guide](https://learn.arm.com/install-guides/weeny-cloud-cli/) | December 09, 2026 | December 11, 2026 | 2 |  | install-guides |  |
 
 | Statistic | Value |
 |-----------|-------|
-| Number of Learning Paths published | 8 |
-| Number of ACM Learning Paths published | 1 |
-| Average time to publish (days) | 14.1 |
+| Number of Learning Paths published | 13 |
+| Number of ACM Learning Paths published | 2 |
+| Average time to publish (days) | 10.5 |
 | Longest time to publish (days) | 28 |
-| Number in 'automotive' | 3 |
-| Number in 'mobile-graphics-and-gaming' | 2 |
+| Number in 'automotive' | 4 |
+| Number in 'mobile-graphics-and-gaming' | 3 |
 | Number in 'laptops-and-desktops' | 2 |
-| Number in 'install-guides' | 1 |
+| Number in 'install-guides' | 3 |
+| Number in 'servers-and-cloud-computing' | 1 |
 
 ## Planned Learning Paths
 | Title | Program | Created Date |
@@ -38,5 +44,5 @@
 Total planned Learning Paths: 7
 
 
-_Report generated on December 04, 2026 at 23:22:29 UTC_
+_Report generated on December 11, 2026 at 21:12:17 UTC_
 
