@@ -17,18 +17,27 @@
 | [Android NDK: Install Guide](https://learn.arm.com/install-guides/android-ndk/) | December 07, 2026 | December 11, 2026 | 4 |  | install-guides |  |
 | [Run an INT8 MatMul graph on Mali G2-Ultra NX](https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/nx-101/) | December 08, 2026 | December 11, 2026 | 3 |  | mobile-graphics-and-gaming |  |
 | [Weeny Cloud CLI: Install Guide](https://learn.arm.com/install-guides/weeny-cloud-cli/) | December 09, 2026 | December 11, 2026 | 2 |  | install-guides |  |
+| [Run AI coding agents with GKE Agent Sandbox on Google Axion](https://learn.arm.com/learning-paths/servers-and-cloud-computing/axion-agent-studio/) |  | December 18, 2026 |  | ACM | servers-and-cloud-computing |  |
+| [Deploy a component to PocketBeagle 2 with AWS IoT Greengrass](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/ti-pocketbeagle2-yocto-gglite-part1/) | November 17, 2026 | December 18, 2026 | 31 |  | embedded-and-microcontrollers |  |
+| [Develop a ROS 2 camera application on Arm Zena CSS](https://learn.arm.com/learning-paths/automotive/innexis_zena_ros2_camera/) | December 04, 2026 | December 18, 2026 | 14 |  | automotive |  |
+| [Daytona: Install Guide](https://learn.arm.com/install-guides/daytona/) | December 10, 2026 | December 18, 2026 | 8 | ACM | install-guides |  |
+| [Analyze AI agent telemetry with ClickHouse on Arm AGI CPU](https://learn.arm.com/learning-paths/servers-and-cloud-computing/clickhouse-agent-observability/) | December 15, 2026 | December 18, 2026 | 3 | ACM | servers-and-cloud-computing |  |
+| [Optimize server workloads with LLVM PGO and BOLT on Arm AGI CPU](https://learn.arm.com/learning-paths/servers-and-cloud-computing/server-pgo-bolt/) | December 15, 2026 | December 18, 2026 | 3 | ACM | servers-and-cloud-computing |  |
+| [Flutter: Install Guide](https://learn.arm.com/install-guides/flutter/) | December 16, 2026 | December 18, 2026 | 2 |  | install-guides |  |
+| [Analyze quantization error with ExecuTorch and Arm VGF](https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/quantization-sensitivity-vgf/) | December 17, 2026 | December 18, 2026 | 1 |  | mobile-graphics-and-gaming |  |
 
 | Statistic | Value |
 |-----------|-------|
-| Number of Learning Paths published | 13 |
-| Number of ACM Learning Paths published | 2 |
-| Average time to publish (days) | 10.5 |
-| Longest time to publish (days) | 28 |
-| Number in 'automotive' | 4 |
-| Number in 'mobile-graphics-and-gaming' | 3 |
+| Number of Learning Paths published | 21 |
+| Number of ACM Learning Paths published | 6 |
+| Average time to publish (days) | 9.9 |
+| Longest time to publish (days) | 31 |
+| Number in 'automotive' | 5 |
+| Number in 'mobile-graphics-and-gaming' | 4 |
 | Number in 'laptops-and-desktops' | 2 |
-| Number in 'install-guides' | 3 |
-| Number in 'servers-and-cloud-computing' | 1 |
+| Number in 'install-guides' | 5 |
+| Number in 'servers-and-cloud-computing' | 4 |
+| Number in 'embedded-and-microcontrollers' | 1 |
 
 ## Planned Learning Paths
 | Title | Program | Created Date |
@@ -44,5 +53,5 @@
 Total planned Learning Paths: 7
 
 
-_Report generated on December 11, 2026 at 21:12:17 UTC_
+_Report generated on December 19, 2026 at 03:28:35 UTC_
 
