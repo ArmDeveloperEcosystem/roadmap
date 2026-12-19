@@ -1,6 +1,6 @@
 # Arm Learning Paths Content Summary
 
-This document provides a summary of the content available in the Arm Learning Paths repository as of December 11, 2026.
+This document provides a summary of the content available in the Arm Learning Paths repository as of December 19, 2026.
 
 ## Learning Paths by Category
 
@@ -8,27 +8,27 @@ The table below shows the breakdown of Learning Paths by category, including bot
 
 | Category | Total | Published | Direct | Shared | Drafts |
 |----------|-------|-----------|--------|--------|--------|
-| Automotive | 19 | 17 | 9 | 10 | 2 |
-| Cross Platform | 60 | 56 | 60 | 0 | 4 |
-| Embedded And Microcontrollers | 98 | 87 | 71 | 27 | 11 |
+| Automotive | 20 | 19 | 10 | 10 | 1 |
+| Cross Platform | 59 | 54 | 59 | 0 | 5 |
+| Embedded And Microcontrollers | 98 | 88 | 72 | 26 | 10 |
 | Laptops And Desktops | 100 | 98 | 58 | 42 | 2 |
-| Mobile Graphics And Gaming | 107 | 106 | 82 | 25 | 1 |
-| Servers And Cloud Computing | 290 | 287 | 248 | 42 | 3 |
+| Mobile Graphics And Gaming | 108 | 105 | 83 | 25 | 3 |
+| Servers And Cloud Computing | 293 | 291 | 251 | 42 | 2 |
 
 ## Install Guides
 
 | Content Type | Count |
 |--------------|-------|
-| Install Guides | 121 |
+| Install Guides | 123 |
 
 ## Summary Totals
 
 | Metric | Count |
 |--------|-------|
-| Total Learning Paths (unique) | 528 |
-| Total Learning Paths (including shared) | 674 |
+| Total Learning Paths (unique) | 533 |
+| Total Learning Paths (including shared) | 678 |
 | Total Learning Paths (drafts) | 23 |
-| Total Published Content (unique Learning Paths + Install Guides) | 649 |
+| Total Published Content (unique Learning Paths + Install Guides) | 656 |
 
 ## Notes
 
